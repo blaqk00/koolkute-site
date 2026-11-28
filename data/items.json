@@ -262,5 +262,41 @@
     "image": "assets/img/cat-bud-vase.webp",
     "affiliate_url": "https://www.naturallife.com/products/cutest-little-bud-vase-cat?variant=42601063579821&_gsid=16PgRiE8wdUz&utm_source=shopify&utm_medium=catalog",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-11-28-a",
+    "drop_date": "2026-11-28",
+    "category": "keychain",
+    "name": "Sanrio x Chiikawa Plush Mascot Keychain (Cinnamoroll Hachiware)",
+    "blurb": "the cutest crossover, cinnamoroll dressed as hachiware. clip it to your bag and let him live his best life. $29.99.",
+    "cute_score": 5,
+    "emoji": "🐥",
+    "image": "assets/img/sanrio-chikawa-cinnamoroll-keychain.webp",
+    "affiliate_url": "https://sutekigifts.com/products/sanrio-x-chiikawa-2025-plush-mascot?variant=46610682413248&_gsid=W1Z3sWhDzPis&utm_source=shopify&utm_medium=catalog",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-11-28-b",
+    "drop_date": "2026-11-28",
+    "category": "stationery",
+    "name": "Kawaii Japanese Hamster Stickers (40pcs)",
+    "blurb": "tiny waterproof hamster stickers for planners and crafts. a whole squeaky little bunch for $6.99.",
+    "cute_score": 4,
+    "emoji": "🐹",
+    "image": "assets/img/hamster-stickers.jpg",
+    "affiliate_url": "https://www.mykawaiistationery.com/products/kawaii-japanese-hamster-stickers?variant=55375860957257&_gsid=6yYCPEPgYMQf&utm_source=shopify&utm_medium=catalog",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-11-28-c",
+    "drop_date": "2026-11-28",
+    "category": "room decor",
+    "name": "Miffy Glow Buddy Lamp",
+    "blurb": "a soft squishy miffy who glows for bedtime. tap to light, instant cozy corner energy. $48.99.",
+    "cute_score": 5,
+    "emoji": "🐰",
+    "image": "assets/img/miffy-glow-buddy-lamp.png",
+    "affiliate_url": "https://kawaiipenshop.com/products/miffy-glow-buddy-lamp?variant=43434233462902&_gsid=9iTWAR6BBjQ4&utm_source=shopify&utm_medium=catalog",
+    "button_text": "shop it"
   }
 ]
