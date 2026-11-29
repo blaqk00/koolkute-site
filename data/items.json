@@ -298,5 +298,41 @@
     "image": "assets/img/miffy-glow-buddy-lamp.png",
     "affiliate_url": "https://kawaiipenshop.com/products/miffy-glow-buddy-lamp?variant=43434233462902&_gsid=9iTWAR6BBjQ4&utm_source=shopify&utm_medium=catalog",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-11-29-a",
+    "drop_date": "2026-11-29",
+    "category": "plush keychain",
+    "name": "Sumikko Gurashi Angelic Ebiten Idol Plush Keychain",
+    "blurb": "sumikko gurashi ebiten went full angel idol. wings, halo, tiny fried shrimp energy. clip him on your bag. $14.99.",
+    "cute_score": 5,
+    "emoji": "🪽",
+    "image": "assets/img/sumikko-gurashi-angelic-ebiten-keychain.jpg",
+    "affiliate_url": "https://shibukawaii.com/products/sumikko-gurashi-angelic-ebiten-idol-plush-keychain",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-11-29-b",
+    "drop_date": "2026-11-29",
+    "category": "plush",
+    "name": "Rilakkuma \"Swirling Cotton Candy Sky\" Small Plush",
+    "blurb": "rilakkuma floating in a cotton candy sky. pastel, squishy, instant cuddle. $34.99.",
+    "cute_score": 5,
+    "emoji": "🍭",
+    "image": "assets/img/rilakkuma-cotton-candy-sky-plush.jpg",
+    "affiliate_url": "https://shibukawaii.com/products/rilakkuma-swirling-cotton-candy-sky-small-plush",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-11-29-c",
+    "drop_date": "2026-11-29",
+    "category": "room decor",
+    "name": "Miffy Fluffy Small Square Tray",
+    "blurb": "a fluffy little miffy tray for your rings and tiny treasures. desk glow up. $21.99.",
+    "cute_score": 4,
+    "emoji": "🐰",
+    "image": "assets/img/miffy-fluffy-square-tray.png",
+    "affiliate_url": "https://shibukawaii.com/products/miffy-fluffy-small-square-tray",
+    "button_text": "shop it"
   }
 ]
