@@ -370,5 +370,41 @@
     "image": "assets/img/sanrio-cozy-interior-rug.jpg",
     "affiliate_url": "https://www.japanla.com/products/sanrio-cozy-interior-rug",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-01-a",
+    "drop_date": "2026-12-01",
+    "category": "room decor",
+    "name": "Calico Critters Fairy Mushroom House",
+    "blurb": "a tiny mushroom cottage for the mushroom fairy and her little friend. comes with a leaf chair and a stew pot. $45.",
+    "cute_score": 5,
+    "emoji": "\ud83c\udf44",
+    "image": "assets/img/calico-critters-fairy-mushroom-house.jpg",
+    "affiliate_url": "https://www.japanla.com/products/calico-critters-fairy-mushroom-house",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-01-b",
+    "drop_date": "2026-12-01",
+    "category": "plush",
+    "name": "Onigiri Mochi Cushion",
+    "blurb": "squish this rice ball and peel the velcro nori to find a tiny umeboshi hiding inside. $40.",
+    "cute_score": 5,
+    "emoji": "\ud83c\udf59",
+    "image": "assets/img/onigiri-mochi-cushion.jpg",
+    "affiliate_url": "https://www.japanla.com/products/onigiri-mochi-plush",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-01-c",
+    "drop_date": "2026-12-01",
+    "category": "stationery",
+    "name": "Monchhichi Friends Notebook",
+    "blurb": "pink and purple monchhichi cover with balloon strings, tabbed pages inside. $12.",
+    "cute_score": 4,
+    "emoji": "\ud83d\udcd2",
+    "image": "assets/img/monchhichi-friends-notebook.jpg",
+    "affiliate_url": "https://www.japanla.com/products/monchhichi-friends-notebook",
+    "button_text": "shop it"
   }
 ]
