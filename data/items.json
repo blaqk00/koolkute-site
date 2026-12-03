@@ -442,5 +442,41 @@
     "image": "assets/img/sanrio-moon-desk-light.jpg",
     "affiliate_url": "https://kawaiipenshop.com/products/sanrio-moon-shaped-desk-light",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-03-a",
+    "drop_date": "2026-12-03",
+    "category": "keychain",
+    "name": "Mofusand Christmas Mascot Plush Charm (Reindeer)",
+    "blurb": "a little orange tabby in a fluffy reindeer hood, tiny antlers, red nose, red bow. 10cm with a ball chain. $22.99",
+    "cute_score": 5,
+    "emoji": "🦌",
+    "image": "assets/img/mofusand-reindeer-plush-charm.jpg",
+    "affiliate_url": "https://sutekigifts.com/products/mofusand-christmas-mascot-plush-charm-reindeer",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-03-b",
+    "drop_date": "2026-12-03",
+    "category": "stationery",
+    "name": "Basic Rilakkuma \"Favorite Things\" Die-cut SP Memo Pad",
+    "blurb": "a rilakkuma head shaped memo pad with double spiral binding and micro-perforated pages. 80 sheets, pocket size. $8.99",
+    "cute_score": 5,
+    "emoji": "🐻",
+    "image": "assets/img/rilakkuma-favorite-things-memo-pad.jpg",
+    "affiliate_url": "https://shibukawaii.com/products/basic-rilakkuma-favorite-things-die-cut-sp-memo-pad",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-03-c",
+    "drop_date": "2026-12-03",
+    "category": "cozy decor",
+    "name": "Miffy House Humidifier",
+    "blurb": "miffy's little house as a 380ml cool-mist humidifier with a soft warm glow inside. desk or bedside. $29.99",
+    "cute_score": 4,
+    "emoji": "🏠",
+    "image": "assets/img/miffy-house-humidifier.jpg",
+    "affiliate_url": "https://sutekigifts.com/products/miffy-house-humidifier",
+    "button_text": "shop it"
   }
 ]
