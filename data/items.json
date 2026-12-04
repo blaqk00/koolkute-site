@@ -478,5 +478,41 @@
     "image": "assets/img/miffy-house-humidifier.jpg",
     "affiliate_url": "https://sutekigifts.com/products/miffy-house-humidifier",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-04-a",
+    "drop_date": "2026-12-04",
+    "category": "plush",
+    "name": "Sleepy Capybara Plush Toy",
+    "blurb": "the sleepiest little capybara. chubby, velvety, and made for couch naps. $18.99.",
+    "cute_score": 5,
+    "emoji": "🦫",
+    "image": "assets/img/sleepy-capybara-plush.jpg",
+    "affiliate_url": "https://roomtery.com/products/sleepy-capybara-plush-toy",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-04-b",
+    "drop_date": "2026-12-04",
+    "category": "stationery",
+    "name": "Sanrio Characters BonBon Drop Seal 3D Stickers (Baby Series)",
+    "blurb": "puffy jelly stickers of hello kitty, my melody and cinnamoroll. peel, stick, repeat. $16.99.",
+    "cute_score": 4,
+    "emoji": "🍬",
+    "image": "assets/img/sanrio-bonbon-drop-stickers.jpg",
+    "affiliate_url": "https://sutekigifts.com/products/sanrio-bon-bon-drop-3d-sticker-baby",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-04-c",
+    "drop_date": "2026-12-04",
+    "category": "room decor",
+    "name": "Kawaii Daisy Flower Throw Pillow",
+    "blurb": "a smiling daisy pillow with blushing cheeks. pure serotonin for your bed. $46.99.",
+    "cute_score": 5,
+    "emoji": "🌼",
+    "image": "assets/img/kawaii-daisy-flower-pillow.jpg",
+    "affiliate_url": "https://roomtery.com/products/kawaii-daisy-flower-throw-pillow",
+    "button_text": "shop it"
   }
 ]
