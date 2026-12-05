@@ -514,5 +514,41 @@
     "image": "assets/img/kawaii-daisy-flower-pillow.jpg",
     "affiliate_url": "https://roomtery.com/products/kawaii-daisy-flower-throw-pillow",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-05-a",
+    "drop_date": "2026-12-05",
+    "category": "room decor",
+    "name": "Pink Heart Dice Ceramic Vase",
+    "blurb": "three glossy pink dice stacked into a little vase. hearts for pips. tiny tulips go in it. $24.99 on sale.",
+    "cute_score": 5,
+    "emoji": "🎲",
+    "image": "assets/img/pink-heart-dice-vase.jpg",
+    "affiliate_url": "https://roomtery.com/products/pink-heart-dice-ceramic-vase",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-05-b",
+    "drop_date": "2026-12-05",
+    "category": "keychain",
+    "name": "Sanrio Nico Nico Matching Plush Keychain 2pc Set",
+    "blurb": "two tiny plush versions of your fave sanrio character, matching but not identical. one for u, one for ur bestie. $13.",
+    "cute_score": 5,
+    "emoji": "🎀",
+    "image": "assets/img/sanrio-nico-nico-plush-keychain-set.jpg",
+    "affiliate_url": "https://japanla.com/products/sanrio-nico-nico-matching-plush-keychain-2pc-set",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-05-c",
+    "drop_date": "2026-12-05",
+    "category": "blind box",
+    "name": "Sanrio Enjoy Idols Figure Clip Blind Box: Series A",
+    "blurb": "sanrio idols with bows and uchiwa fans, 2 inches tall. mystery character, doubles as a little note clip. $8.",
+    "cute_score": 4,
+    "emoji": "📎",
+    "image": "assets/img/sanrio-enjoy-idols-blind-box.jpg",
+    "affiliate_url": "https://japanla.com/products/sanrio-enjoy-idols-blind-box-series-a",
+    "button_text": "shop it"
   }
 ]
