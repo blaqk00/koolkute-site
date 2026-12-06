@@ -550,5 +550,41 @@
     "image": "assets/img/sanrio-enjoy-idols-blind-box.jpg",
     "affiliate_url": "https://japanla.com/products/sanrio-enjoy-idols-blind-box-series-a",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-06-a",
+    "drop_date": "2026-12-06",
+    "category": "plush",
+    "name": "Hello Kitty Dreamy Pink Christmas Bean Doll",
+    "blurb": "hello kitty in full pink christmas mode: gingerbread dress, tiny bow, 8 inches of squish. officially festive. $33.",
+    "cute_score": 5,
+    "emoji": "🎄",
+    "image": "assets/img/hello-kitty-dreamy-pink-christmas-doll.jpg",
+    "affiliate_url": "https://www.japanla.com/products/hello-kitty-dreamy-pink-christmas-bean-doll",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-06-b",
+    "drop_date": "2026-12-06",
+    "category": "figure",
+    "name": "Sanrio Plush and Together Gashapon: My Melody",
+    "blurb": "my melody cuddling a mini my melody, 4cm of pure duplicate energy. pick ur character, they each hold their own tiny plush. $9.99.",
+    "cute_score": 5,
+    "emoji": "🧸",
+    "image": "assets/img/sanrio-plush-together-gashapon.jpg",
+    "affiliate_url": "https://sutekigifts.com/products/sanrio-characters-plush-and-together-figure",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-06-c",
+    "drop_date": "2026-12-06",
+    "category": "room decor",
+    "name": "Mini Roni Oni on Couch Ambient Light",
+    "blurb": "a grumpy little oni in a lavender armchair that glows. 3.6 inches, usb-c, sits on ur nightstand and judges u softly. $22.",
+    "cute_score": 4,
+    "emoji": "🛋️",
+    "image": "assets/img/mini-roni-oni-couch-light.jpg",
+    "affiliate_url": "https://www.japanla.com/products/mini-roni-oni-on-couch-ambient-light",
+    "button_text": "shop it"
   }
 ]
