@@ -586,5 +586,41 @@
     "image": "assets/img/mini-roni-oni-couch-light.jpg",
     "affiliate_url": "https://www.japanla.com/products/mini-roni-oni-on-couch-ambient-light",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-07-a",
+    "drop_date": "2026-12-07",
+    "category": "plush",
+    "name": "Rilakkuma Holiday Town Christmas Plush",
+    "blurb": "chairoikoguma in a green velvet santa coat holding his own tiny tree. tartan bow, pompom hat, full holiday mode. $29.99, 2 left.",
+    "cute_score": 5,
+    "emoji": "🎄",
+    "image": "assets/img/rilakkuma-holiday-town-plush.jpg",
+    "affiliate_url": "https://shibukawaii.com/products/rilakkuma-holiday-town-christmas-plush",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-07-b",
+    "drop_date": "2026-12-07",
+    "category": "stationery",
+    "name": "Sanrio Rotating Pen Holder",
+    "blurb": "a pink spinny desk stand with hello kitty, my melody, kuromi and pompompurin on clouds. four little sections, one twist to get ur pen. $27.99, 3 left.",
+    "cute_score": 4,
+    "emoji": "🌀",
+    "image": "assets/img/sanrio-rotating-pen-holder.jpg",
+    "affiliate_url": "https://shibukawaii.com/products/sanrio-rotating-pen-holder",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-07-c",
+    "drop_date": "2026-12-07",
+    "category": "keychain",
+    "name": "Cinnamoroll x DOLLY MIX Plush Keychain",
+    "blurb": "cinnamoroll with a whipped cream hat and a cherry on top, starry blue dress to match. clip him on ur bag. $31.99, 3 left.",
+    "cute_score": 5,
+    "emoji": "☁️",
+    "image": "assets/img/cinnamoroll-dolly-mix-plush-keychain.jpg",
+    "affiliate_url": "https://shibukawaii.com/products/cinnamoroll-x-dolly-mix-plush-keychain",
+    "button_text": "shop it"
   }
 ]
