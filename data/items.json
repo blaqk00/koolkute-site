@@ -622,5 +622,41 @@
     "image": "assets/img/cinnamoroll-dolly-mix-plush-keychain.jpg",
     "affiliate_url": "https://shibukawaii.com/products/cinnamoroll-x-dolly-mix-plush-keychain",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-08-a",
+    "drop_date": "2026-12-08",
+    "category": "stationery",
+    "name": "Chiikawa Honey Bee Bobble Figure & Memo Holder",
+    "blurb": "chiikawa, hachiware and usagi as tiny honey bees on a spring, wobbling on ur desk and holding ur notes with a flower clip. $13.99.",
+    "cute_score": 5,
+    "emoji": "🐝",
+    "image": "assets/img/chiikawa-honey-bee-memo-holder.jpg",
+    "affiliate_url": "https://sutekigifts.com/products/chiikawa-honey-bee-bobble-figure-memo-holder",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-08-b",
+    "drop_date": "2026-12-08",
+    "category": "keychain",
+    "name": "Maison de FLEUR Rilakkuma Ribbon Charm",
+    "blurb": "korilakkuma in a pink houndstooth dress and bow, hung on a pearl chain so ur bag looks like it went to paris. $29.99 (was $32).",
+    "cute_score": 5,
+    "emoji": "🎀",
+    "image": "assets/img/rilakkuma-maison-de-fleur-ribbon-charm.jpg",
+    "affiliate_url": "https://sutekigifts.com/products/maison-de-fleur-rilakkuma-ribbon-charm",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-08-c",
+    "drop_date": "2026-12-08",
+    "category": "plush",
+    "name": "Sanrio Flat Mochi Plush (Chococat)",
+    "blurb": "chococat squished flat like a mochi, 10x12 inches of pure squish for ur bed or couch. $48, 2 left.",
+    "cute_score": 4,
+    "emoji": "🐱",
+    "image": "assets/img/chococat-flat-mochi-plush.jpg",
+    "affiliate_url": "https://www.japanla.com/products/sanrio-flat-mochi-plush",
+    "button_text": "shop it"
   }
 ]
