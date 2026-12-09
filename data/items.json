@@ -658,5 +658,41 @@
     "image": "assets/img/chococat-flat-mochi-plush.jpg",
     "affiliate_url": "https://www.japanla.com/products/sanrio-flat-mochi-plush",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-09-a",
+    "drop_date": "2026-12-09",
+    "category": "plush",
+    "name": "Rilakkuma \"Swirling Cotton Candy Sky\" Small Plush (Kiiroitori)",
+    "blurb": "kiiroitori floating in a pastel sky, pink fading into blue with little blue bows on his head. only the kiiroitori one is left, 1 left.",
+    "cute_score": 5,
+    "emoji": "🐣",
+    "image": "assets/img/rilakkuma-cotton-candy-sky-plush.jpg",
+    "affiliate_url": "https://shibukawaii.com/products/rilakkuma-swirling-cotton-candy-sky-small-plush",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-09-b",
+    "drop_date": "2026-12-09",
+    "category": "stationery",
+    "name": "Sumikko Gurashi Angelic Ebiten Idol Memo Pad",
+    "blurb": "sparkly hologram memo pad that looks like a tiny concert ticket. ebiten in full idol mode with a little ribbon. $6.99, 1 left.",
+    "cute_score": 4,
+    "emoji": "🎫",
+    "image": "assets/img/sumikko-ebiten-memo-pad.jpg",
+    "affiliate_url": "https://shibukawaii.com/products/sumikko-gurashi-angelic-ebiten-idol-memo-pad",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-09-c",
+    "drop_date": "2026-12-09",
+    "category": "room decor",
+    "name": "Cherry Wall Garland",
+    "blurb": "pastel pink felt cherries on a string. one thumbtack and ur whole wall gets a little orchard.",
+    "cute_score": 4,
+    "emoji": "🍒",
+    "image": "assets/img/cherry-wall-garland.jpg",
+    "affiliate_url": "https://roomtery.com/products/cherry-wall-garland",
+    "button_text": "shop it"
   }
 ]
