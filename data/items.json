@@ -766,5 +766,41 @@
     "image": "assets/img/kawaii-axolotl-night-light.jpg",
     "affiliate_url": "https://roomtery.com/products/kawaii-purple-axolotl-silicone-night-light",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-12-a",
+    "drop_date": "2026-12-12",
+    "category": "room decor",
+    "name": "Kawaii Icecream Desktop Storage Shelf",
+    "blurb": "a pastel soft-serve shelf with strawberry cream drawers, for hiding ur trinkets behind a cherry. $26.99 at roomtery.",
+    "cute_score": 5,
+    "emoji": "🍦",
+    "image": "assets/img/kawaii-icecream-desktop-shelf.jpg",
+    "affiliate_url": "https://roomtery.com/products/kawaii-icecream-desktop-storage-shelf",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-12-b",
+    "drop_date": "2026-12-12",
+    "category": "keychain",
+    "name": "Mini Taiyaki Plush Bag Charm",
+    "blurb": "a tiny fuzzy taiyaki that clips on ur bag and looks like a snack. fish-shaped friend, 15 bucks at lulufun studio.",
+    "cute_score": 5,
+    "emoji": "🐟",
+    "image": "assets/img/mini-taiyaki-plush-charm.jpg",
+    "affiliate_url": "https://www.lulufunstudio.com/products/daily-white-mini-taiyaki-plush-bag-charms",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-12-c",
+    "drop_date": "2026-12-12",
+    "category": "stationery",
+    "name": "Soft Bloom Washi Tape Set of 3",
+    "blurb": "three rolls of puppy, bunny and bear tapes for ur journal. pastel and soft, $11.99 at kawaii pen shop, was $14.99.",
+    "cute_score": 4,
+    "emoji": "🎀",
+    "image": "assets/img/soft-bloom-washi-tape-set.jpg",
+    "affiliate_url": "https://kawaiipenshop.com/products/soft-bloom-washi-tape-set-of-3",
+    "button_text": "shop it"
   }
 ]
