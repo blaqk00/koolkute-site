@@ -802,5 +802,41 @@
     "image": "assets/img/soft-bloom-washi-tape-set.jpg",
     "affiliate_url": "https://kawaiipenshop.com/products/soft-bloom-washi-tape-set-of-3",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-13-a",
+    "drop_date": "2026-12-13",
+    "category": "plush",
+    "name": "Pusheen Shaved Ice Plush",
+    "blurb": "pusheen as a lil shaved ice cup, pastel rainbow swirls and a cherry on top. she stands up on her own, $18 at japanla.",
+    "cute_score": 5,
+    "emoji": "🍧",
+    "image": "assets/img/pusheen-shaved-ice-plush.jpg",
+    "affiliate_url": "https://www.japanla.com/collections/plush/products/pusheen-shaved-ice-plush",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-13-b",
+    "drop_date": "2026-12-13",
+    "category": "stationery",
+    "name": "Basic Rilakkuma \"Favorite Things\" Die-cut Memo Pad",
+    "blurb": "a memo pad die-cut into a whole bear head, 80 pages on a spiral. cozy notes only, $8.99 at shibu kawaii.",
+    "cute_score": 5,
+    "emoji": "🐻",
+    "image": "assets/img/rilakkuma-favorite-things-memo-pad.jpg",
+    "affiliate_url": "https://shibukawaii.com/products/basic-rilakkuma-favorite-things-die-cut-sp-memo-pad",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-13-c",
+    "drop_date": "2026-12-13",
+    "category": "keychain",
+    "name": "Cinnamoroll x DOLLY MIX Plush Keychain",
+    "blurb": "fluffy cinnamoroll with star-tipped ears and a lil creampuff on his head, on a gold chain. 3 left, $31.99 at shibu kawaii.",
+    "cute_score": 5,
+    "emoji": "☁️",
+    "image": "assets/img/cinnamoroll-dolly-mix-plush-keychain.jpg",
+    "affiliate_url": "https://shibukawaii.com/products/cinnamoroll-x-dolly-mix-plush-keychain",
+    "button_text": "shop it"
   }
 ]
