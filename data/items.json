@@ -838,5 +838,41 @@
     "image": "assets/img/cinnamoroll-dolly-mix-plush-keychain.jpg",
     "affiliate_url": "https://shibukawaii.com/products/cinnamoroll-x-dolly-mix-plush-keychain",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-14-a",
+    "drop_date": "2026-12-14",
+    "category": "plush",
+    "name": "Rilakkuma Holiday Cake Plush",
+    "blurb": "a bear in a red santa hat with a lil green tree on top, wearing a tiered caramel-cake outfit with star sparkles. like a dessert you can hug, $45 at japanla, 11 left.",
+    "cute_score": 5,
+    "emoji": "🎂",
+    "image": "assets/img/rilakkuma-holiday-cake-plush.jpg",
+    "affiliate_url": "https://www.japanla.com/products/rilakkuma-holiday-cake-plush",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-14-b",
+    "drop_date": "2026-12-14",
+    "category": "stationery",
+    "name": "Sanrio Snow Day Pop-Up Memo Pad",
+    "blurb": "opens into a whole snowy village scene, moon and pine trees, with hello kitty and friends skating across it in winter hats. $7.99 at kawaii pen shop, was $10.99.",
+    "cute_score": 5,
+    "emoji": "❄️",
+    "image": "assets/img/sanrio-snow-day-pop-up-memo-pad.jpg",
+    "affiliate_url": "https://kawaiipenshop.com/products/sanrio-characters-pop-up-memo-pad-snowed-in",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-14-c",
+    "drop_date": "2026-12-14",
+    "category": "home decor",
+    "name": "Christmas Tree Coffee Mug",
+    "blurb": "a glossy green ceramic mug sculpted like a tiered christmas tree, ridged layers and all. holds 230ml of cocoa, $29.99 at roomtery.",
+    "cute_score": 4,
+    "emoji": "🎄",
+    "image": "assets/img/christmas-tree-coffee-mug.jpg",
+    "affiliate_url": "https://roomtery.com/products/christmas-tree-coffee-mug",
+    "button_text": "shop it"
   }
 ]
