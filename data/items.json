@@ -910,5 +910,41 @@
   "image": "assets/img/coquette-bow-ice-cream-mug.jpg",
   "affiliate_url": "https://roomtery.com/products/coquette-bow-ice-cream-mug",
   "button_text": "shop it"
+ },
+ {
+  "id": "drop-2026-12-16-a",
+  "drop_date": "2026-12-16",
+  "category": "collectible figure",
+  "name": "Tokidoki x Hello Kitty Cozy Unicorno Figure",
+  "blurb": "hello kitty unicorno in a fluffy teddy bear onesie, hugging an even tinier hello kitty plush. 2.75in, $18 at japanla.",
+  "cute_score": 5,
+  "emoji": "🦄",
+  "image": "assets/img/tokidoki-cozy-unicorno-hello-kitty.png",
+  "affiliate_url": "https://www.japanla.com/products/tokidoki-x-hello-kitty-friends-cozy-unicorno-hello-kitty-special-edition-figure",
+  "button_text": "shop it"
+ },
+ {
+  "id": "drop-2026-12-16-b",
+  "drop_date": "2026-12-16",
+  "category": "plush",
+  "name": "Monchhichi Kawaii Messenger Bag Girl Plush",
+  "blurb": "7in monchhichi girl in a blue rainbow tee and pink bows, carrying a lil plush bear messenger bag. $33 at japanla, 9 left.",
+  "cute_score": 4,
+  "emoji": "🧸",
+  "image": "assets/img/monchhichi-messenger-bag-girl-plush.png",
+  "affiliate_url": "https://www.japanla.com/products/monchhichi-kawaii-messenger-bag-girl-plush",
+  "button_text": "shop it"
+ },
+ {
+  "id": "drop-2026-12-16-c",
+  "drop_date": "2026-12-16",
+  "category": "stationery",
+  "name": "Rilakkuma Swirling Cotton Candy Sky Multi-Pen Stand",
+  "blurb": "cloud shaped pen stand, pastel pink melting into baby blue, with korilakkuma and chairoikoguma peeking out in lil blue bows. $32.99 at shibukawaii, 2 left.",
+  "cute_score": 4,
+  "emoji": "☁️",
+  "image": "assets/img/rilakkuma-cotton-candy-pen-stand.jpg",
+  "affiliate_url": "https://shibukawaii.com/products/rilakkuma-swirling-cotton-candy-sky-multi-pen-stand",
+  "button_text": "shop it"
  }
 ]
