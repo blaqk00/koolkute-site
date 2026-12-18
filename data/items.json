@@ -982,5 +982,41 @@
     "image": "assets/img/pudding-cup-pen-holder.jpg",
     "affiliate_url": "https://roomtery.com/products/pudding-cup-pen-holder",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-18-a",
+    "drop_date": "2026-12-18",
+    "category": "plush",
+    "name": "Korilakkuma Monkey Plush",
+    "blurb": "korilakkuma all bundled up like a tiny monkey, fuzzy ears, a curly tail and a soft little belly for hugging. $40 at japanla, only 3 left.",
+    "cute_score": 5,
+    "emoji": "🐵",
+    "image": "assets/img/korilakkuma-monkey-plush.png",
+    "affiliate_url": "https://www.japanla.com/products/korilakkuma-monkey-plush",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-18-b",
+    "drop_date": "2026-12-18",
+    "category": "stationery",
+    "name": "Sanrio Characters Memo Pad (Sakura Hana)",
+    "blurb": "palm sized lined memo pad with sanrio friends tucked between cherry blossoms, 70 sheets and small enough for a tote bag. $6.99 (was $7.99) at kawaii pen shop, in stock.",
+    "cute_score": 4,
+    "emoji": "🌸",
+    "image": "assets/img/sanrio-sakura-hana-memo-pad.jpg",
+    "affiliate_url": "https://kawaiipenshop.com/products/sanrio-characters-memo-pad-sakura-hana",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-18-c",
+    "drop_date": "2026-12-18",
+    "category": "keychain",
+    "name": "tokidoki Cactus Pups Frenzies Pup in Pink Keychain",
+    "blurb": "tiny tokidoki cactus pup with pink blooms and its own lil watering can charm, about an inch and a quarter tall. $12 at japanla, 18 left.",
+    "cute_score": 5,
+    "emoji": "🌵",
+    "image": "assets/img/tokidoki-cactus-pup-pink-keychain.png",
+    "affiliate_url": "https://www.japanla.com/products/cactus-pups-frenzies-pup-in-pink-special-edition-keychain",
+    "button_text": "shop it"
   }
 ]
