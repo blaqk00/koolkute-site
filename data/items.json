@@ -1018,5 +1018,41 @@
     "image": "assets/img/tokidoki-cactus-pup-pink-keychain.png",
     "affiliate_url": "https://www.japanla.com/products/cactus-pups-frenzies-pup-in-pink-special-edition-keychain",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-19-a",
+    "drop_date": "2026-12-19",
+    "category": "plush",
+    "name": "Piglet in a Peach Plush Hideaway Set",
+    "blurb": "a chubby pink piglet napping inside a fuzzy red peach hideaway with a leafy top. the piglet pops out for cuddles, so it doubles as a tiny plush bed. $26.99 for the 9.8in at roomtery, in stock.",
+    "cute_score": 5,
+    "emoji": "🍑",
+    "image": "assets/img/piglet-peach-plush-hideaway.jpg",
+    "affiliate_url": "https://roomtery.com/products/piglet-in-a-peach-plush-hideaway-set",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-19-b",
+    "drop_date": "2026-12-19",
+    "category": "stationery",
+    "name": "Sanrio Characters Memo Pad - Mood Notes",
+    "blurb": "50 memo sheets where the sanrio friends show off tiny mood faces, happy, sleepy, busy, all of it. 7.6 x 10cm. hello kitty 17 left, $6.99 (was $8.99) at kawaii pen shop.",
+    "cute_score": 4,
+    "emoji": "📝",
+    "image": "assets/img/sanrio-mood-notes-memo-pad.png",
+    "affiliate_url": "https://kawaiipenshop.com/products/sanrio-characters-memo-pad-mood-notes",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-19-c",
+    "drop_date": "2026-12-19",
+    "category": "keychain",
+    "name": "Sanrio Character Keychain",
+    "blurb": "a soft silicone sanrio figurine with two matching charms and a wrist strap, made to dangle off ur bag or keys. hello kitty 30 left, $16.99 (was $19.99) at kawaii pen shop.",
+    "cute_score": 4,
+    "emoji": "🔑",
+    "image": "assets/img/sanrio-character-keychain.jpg",
+    "affiliate_url": "https://kawaiipenshop.com/products/sanrio-character-keychain",
+    "button_text": "shop it"
   }
 ]
