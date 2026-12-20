@@ -1054,5 +1054,41 @@
     "image": "assets/img/sanrio-character-keychain.jpg",
     "affiliate_url": "https://kawaiipenshop.com/products/sanrio-character-keychain",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-20-a",
+    "drop_date": "2026-12-20",
+    "category": "drinkware",
+    "name": "Sanrio Clear Water Bottle with Strap",
+    "blurb": "clear bottle with ur fave sanrio character printed on it, a twist lid with a loop for charms, and a matching character face charm plus carry strap. hello kitty, my melody and cinnamoroll all in stock. $21 at japanla.",
+    "cute_score": 5,
+    "emoji": "🥤",
+    "image": "assets/img/sanrio-clear-water-bottle.png",
+    "affiliate_url": "https://www.japanla.com/products/sanrio-clear-water-bottle-with-strap",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-20-b",
+    "drop_date": "2026-12-20",
+    "category": "tech",
+    "name": "Monchhichi PopOut PopGrip",
+    "blurb": "monchhichi's face in fluffy pink plush fur as a magsafe phone grip. twists off for wireless charging and doubles as a lil stand for scrolling. $45 at japanla, in stock.",
+    "cute_score": 4,
+    "emoji": "📱",
+    "image": "assets/img/monchhichi-popgrip.png",
+    "affiliate_url": "https://www.japanla.com/products/monchhichi-popout-popgrip",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-20-c",
+    "drop_date": "2026-12-20",
+    "category": "decor",
+    "name": "Melting Drip Wooden Floating Wall Shelf",
+    "blurb": "a wall ledge shaped like a melting paint drip, pink or green painted wood, 10.6 x 12.6 in. holds mini plants, crystals or figurines. $44.99 (was $62.99) at roomtery, in stock.",
+    "cute_score": 4,
+    "emoji": "🎨",
+    "image": "assets/img/melting-drip-wall-shelf.jpg",
+    "affiliate_url": "https://roomtery.com/products/melting-drip-wooden-floating-wall-shelf",
+    "button_text": "shop it"
   }
 ]
