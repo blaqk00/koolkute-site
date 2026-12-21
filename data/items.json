@@ -1090,5 +1090,41 @@
     "image": "assets/img/melting-drip-wall-shelf.jpg",
     "affiliate_url": "https://roomtery.com/products/melting-drip-wooden-floating-wall-shelf",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-21-a",
+    "drop_date": "2026-12-21",
+    "category": "plush",
+    "name": "Sanrio Ice Cream Cone Bean Doll (Hello Kitty Mocha)",
+    "blurb": "hello kitty scooped into a caramel waffle cone, pink bow with a lil strawberry on top and chocolate drizzle with pastel sprinkles. weighted beans in the base so she sits up on her own, about 7 in. $46 at japanla, 10 left.",
+    "cute_score": 5,
+    "emoji": "🍦",
+    "image": "assets/img/sanrio-ice-cream-cone-bean-doll.jpg",
+    "affiliate_url": "https://www.japanla.com/products/sanrio-ice-cream-cone-bean-doll",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-21-b",
+    "drop_date": "2026-12-21",
+    "category": "blind box",
+    "name": "Miffy Figure Phone Stand - Surprise Box",
+    "blurb": "blind box miffy bunny that doubles as a phone stand. six pastel-tee designs plus a rare crowned one (4 of 96), lil legs stretch out to hold ur phone. $22.99 (was $34.99) at kawaii pen shop, 7 left.",
+    "cute_score": 4,
+    "emoji": "🐰",
+    "image": "assets/img/miffy-figure-phone-stand.jpg",
+    "affiliate_url": "https://kawaiipenshop.com/products/miffy-figure-phone-stand-surprise-box",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-21-c",
+    "drop_date": "2026-12-21",
+    "category": "decor",
+    "name": "Sanrio Characters Mini Drawer Organizer (Limited Edition)",
+    "blurb": "tiny two-drawer desk organizer with a big character face on each lid, clear glittery plastic and pastel drawers, small enough to hold in one hand. hello kitty, kuromi and cinnamoroll in stock. $18.99 (was $23.99) at kawaii pen shop.",
+    "cute_score": 4,
+    "emoji": "🗄️",
+    "image": "assets/img/sanrio-mini-drawer-organizer.jpg",
+    "affiliate_url": "https://kawaiipenshop.com/products/sanrio-characters-mini-drawer-organizer-limited-edition",
+    "button_text": "shop it"
   }
 ]
