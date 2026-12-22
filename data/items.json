@@ -1126,5 +1126,41 @@
     "image": "assets/img/sanrio-mini-drawer-organizer.jpg",
     "affiliate_url": "https://kawaiipenshop.com/products/sanrio-characters-mini-drawer-organizer-limited-edition",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-22-a",
+    "drop_date": "2026-12-22",
+    "category": "plush",
+    "name": "Hello Kitty Baby Animal Hug Plush (Dolphin)",
+    "blurb": "hello kitty hugging a tiny pastel blue baby dolphin, big pink bow and rosy cheeks, 6 x 8 inches of pure squeeze. $43 at japanla, last one",
+    "cute_score": 5,
+    "emoji": "🐬",
+    "image": "assets/img/hello-kitty-baby-animal-hug-plush-dolphin.jpg",
+    "affiliate_url": "https://www.japanla.com/products/hello-kitty-baby-animal-hug-plush",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-22-b",
+    "drop_date": "2026-12-22",
+    "category": "keychain",
+    "name": "Sanrio Sailor Signature Keychain (Kuromi)",
+    "blurb": "kuromi in an iridescent lilac sailor dress with a pearl collar and sailor hat, plus a matching pink KUROMI anchor strap. $17 at japanla, last one",
+    "cute_score": 4,
+    "emoji": "🎀",
+    "image": "assets/img/sanrio-sailor-signature-keychain-kuromi.jpg",
+    "affiliate_url": "https://www.japanla.com/products/sanrio-sailor-signature-keychain",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-22-c",
+    "drop_date": "2026-12-22",
+    "category": "stationery",
+    "name": "Chiikawa Masking Sticker Roll",
+    "blurb": "100 peel-and-stick chiikawa moments, tiny usagi and hachiware in shark hoods and raincoats, unrolls like tape. $4.99 (was $5.99) at kawaii pen shop",
+    "cute_score": 4,
+    "emoji": "🐹",
+    "image": "assets/img/chiikawa-masking-sticker-roll.jpg",
+    "affiliate_url": "https://kawaiipenshop.com/products/chiikawa-masking-tapes",
+    "button_text": "shop it"
   }
 ]
