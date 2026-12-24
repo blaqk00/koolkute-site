@@ -1198,5 +1198,41 @@
   "image": "assets/img/coquette-bow-wooden-shelf.jpg",
   "affiliate_url": "https://roomtery.com/products/coquette-bow-shaped-wooden-shelf",
   "button_text": "shop it"
+ },
+ {
+  "id": "drop-2026-12-24-a",
+  "drop_date": "2026-12-24",
+  "category": "plush",
+  "name": "Smiski Hugging Knees Plush",
+  "blurb": "pale lime glow-creature hugging its knees, tiny dot eyes and a sleepy mouth, pure soft sad-cute. $46 at japanla, hugging knees style in stock.",
+  "cute_score": 5,
+  "emoji": "🟢",
+  "image": "assets/img/smiski-hugging-knees-plush.jpg",
+  "affiliate_url": "https://www.japanla.com/products/smiski-plush",
+  "button_text": "shop it"
+ },
+ {
+  "id": "drop-2026-12-24-b",
+  "drop_date": "2026-12-24",
+  "category": "stationery",
+  "name": "Mofusand Sweet Clouds Memo Pad",
+  "blurb": "orange tabby hugging a three-dango skewer, pastel wagashi and cherry blossoms behind it. $8.99 (was $10.99) at kawaii pen shop, all designs in stock.",
+  "cute_score": 5,
+  "emoji": "🍣",
+  "image": "assets/img/mofusand-sweet-clouds-memo-pad.jpg",
+  "affiliate_url": "https://kawaiipenshop.com/products/mofusand-sweet-clouds-memo-pad-series",
+  "button_text": "shop it"
+ },
+ {
+  "id": "drop-2026-12-24-c",
+  "drop_date": "2026-12-24",
+  "category": "decor",
+  "name": "Doraemon Ambient Light",
+  "blurb": "squishy seated doraemon, eyes squeezed shut in a happy squint, red nose and gold bell. tap to glow, usb-c rechargeable, $25 at japanla, 24 in stock.",
+  "cute_score": 4,
+  "emoji": "💡",
+  "image": "assets/img/doraemon-ambient-light.jpg",
+  "affiliate_url": "https://www.japanla.com/products/doraemon-ambient-light",
+  "button_text": "shop it"
  }
 ]
