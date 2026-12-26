@@ -1270,5 +1270,41 @@
     "image": "assets/img/my-melody-kuromi-netflix-key-ring.png",
     "affiliate_url": "https://www.japanla.com/products/my-melody-and-kuromi-netflix-series-acrylic-key-ring",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-26-a",
+    "drop_date": "2026-12-26",
+    "category": "plush",
+    "name": "Snorlax 10\" Plush",
+    "blurb": "snorlax with both arms thrown wide open for a hug, belly out and that sleepy face. 10in of official pokemon squish, 3 left. $45, japanla.",
+    "cute_score": 4,
+    "emoji": "💤",
+    "image": "assets/img/snorlax-10-plush.jpg",
+    "affiliate_url": "https://www.japanla.com/products/snorlax-10-plush",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-26-b",
+    "drop_date": "2026-12-26",
+    "category": "stationery",
+    "name": "Sanrio Characters Storybook Memo Pad",
+    "blurb": "palm-size memo pad dressed like a tiny illustrated storybook, 80 sheets across 4 designs with my melody, cinnamoroll, kuromi and little twin stars in soft vintage art. $8.99 (was $11.99) at kawaii pen shop.",
+    "cute_score": 5,
+    "emoji": "📖",
+    "image": "assets/img/sanrio-storybook-memo-pad.jpg",
+    "affiliate_url": "https://kawaiipenshop.com/products/sanrio-characters-storybook-memo-pad",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-26-c",
+    "drop_date": "2026-12-26",
+    "category": "room decor",
+    "name": "Tayto Potato Ambient Light",
+    "blurb": "a grinning little potato that glows. squishy rechargeable silicone lamp, tap to switch it on and cycle 3 brightness levels, about 4.7in. $22 at japanla.",
+    "cute_score": 4,
+    "emoji": "🥔",
+    "image": "assets/img/tayto-potato-ambient-light.jpg",
+    "affiliate_url": "https://www.japanla.com/products/tayto-potato-ambient-light",
+    "button_text": "shop it"
   }
 ]
