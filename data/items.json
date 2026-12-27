@@ -1306,5 +1306,41 @@
     "image": "assets/img/tayto-potato-ambient-light.jpg",
     "affiliate_url": "https://www.japanla.com/products/tayto-potato-ambient-light",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-27-a",
+    "drop_date": "2026-12-27",
+    "category": "plush",
+    "name": "Tokage Holiday Plush",
+    "blurb": "san-x tokage the mint-green lizard all bundled up in a pastel pink santa hat and cape with a big satin bow, hugging a tiny yellow star. about 4 x 5.5in of ridiculous. $24 at japanla, in stock.",
+    "cute_score": 5,
+    "emoji": "🦎",
+    "image": "assets/img/tokage-holiday-plush.jpg",
+    "affiliate_url": "https://www.japanla.com/products/tokage-holiday-plush",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-27-b",
+    "drop_date": "2026-12-27",
+    "category": "stationery",
+    "name": "Jinbesan Donut Island Memo Pad",
+    "blurb": "jinbesan the whale shark and his ocean pals swimming through a sea of frosted donuts. 80 sheets, 4 designs, grid and lined pages, 15 x 10.5cm with a clear cover. $10.99 (was $13.99) at kawaii pen shop.",
+    "cute_score": 5,
+    "emoji": "🍩",
+    "image": "assets/img/jinbesan-donut-memo-pad.png",
+    "affiliate_url": "https://kawaiipenshop.com/products/jinbesan-donut-island-memo-pad-donut-party",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2026-12-27-c",
+    "drop_date": "2026-12-27",
+    "category": "room decor",
+    "name": "Macaron Cloud LED Table Lamp",
+    "blurb": "two puffy stacked macaron discs glowing warm on a slim chrome stem. 3 light colors with stepless dimming, usb plug, about 7.9 x 11.6in. comes in white, orange or pink. $54.99 (was $76.99) at roomtery, in stock.",
+    "cute_score": 4,
+    "emoji": "💡",
+    "image": "assets/img/macaron-cloud-led-lamp.jpg",
+    "affiliate_url": "https://roomtery.com/products/macaron-cloud-led-table-lamp",
+    "button_text": "shop it"
   }
 ]
