@@ -1450,5 +1450,41 @@
   "image": "assets/img/sanrio-mini-drawer-organizer.jpg",
   "affiliate_url": "https://kawaiipenshop.com/products/sanrio-characters-mini-drawer-organizer-limited-edition",
   "button_text": "shop it"
+ },
+ {
+  "id": "drop-2026-12-31-a",
+  "drop_date": "2026-12-31",
+  "category": "keychain",
+  "name": "Monchhichi Sakura Girl Keychain",
+  "blurb": "$28 at japanla. monchhichi girl in her cherry blossom fit, soft velvety plush with sakura details, about 5in. official sekiguchi, clips onto keys or a bag. 32 in stock.",
+  "cute_score": 5,
+  "emoji": "🌸",
+  "image": "assets/img/monchhichi-sakura-girl-keychain.jpg",
+  "affiliate_url": "https://www.japanla.com/products/monchhichi-sakura-girl-keychain",
+  "button_text": "shop it"
+ },
+ {
+  "id": "drop-2026-12-31-b",
+  "drop_date": "2026-12-31",
+  "category": "stationery",
+  "name": "2-in-1 Cat Paw Correction & Glue Tape Roller",
+  "blurb": "$6.99 (was $8.99) at kawaii pen shop. a roller shaped like a cat's arm and paw, glue tape on one end and white correction tape on the other. 2 x 10.5cm, pink only 5 left.",
+  "cute_score": 4,
+  "emoji": "🐾",
+  "image": "assets/img/cat-paw-correction-tape-roller.jpg",
+  "affiliate_url": "https://kawaiipenshop.com/products/2-in-1-cat-paw-correction-tape-and-glue-tape-roller",
+  "button_text": "shop it"
+ },
+ {
+  "id": "drop-2026-12-31-c",
+  "drop_date": "2026-12-31",
+  "category": "room decor",
+  "name": "3D Checkered Cushion Cover",
+  "blurb": "$20.99 at roomtery. curved-space checkerboard pillow cover with a hidden zipper, purple, black, orange or yellow. 16x16in and 18x18in, all in stock.",
+  "cute_score": 4,
+  "emoji": "🟪",
+  "image": "assets/img/3d-checkered-cushion-cover.jpg",
+  "affiliate_url": "https://roomtery.com/products/3d-checkered-cushion-cover",
+  "button_text": "shop it"
  }
 ]
