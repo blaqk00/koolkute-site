@@ -1522,5 +1522,41 @@
     "image": "assets/img/furukawashiko-cats-in-mugs-sticky-notes.jpg",
     "affiliate_url": "https://www.kawaiipenshop.com/products/furukawashiko-sticky-notes-cats-in-mugs",
     "button_text": "shop it"
+  },
+  {
+    "id": "drop-2027-01-02-a",
+    "drop_date": "2027-01-02",
+    "category": "plush",
+    "name": "Sanrio Colorful Dress Plush (U*SA*HA*NA)",
+    "blurb": "$58 at japanla. usahana bunny with one blue ear and one hot pink ear, wearing a tiered orange organza ruffle dress, satin bows on her head and neck and a tiny gold heart charm. about 6 x 8in, 12 left.",
+    "cute_score": 5,
+    "emoji": "🐰",
+    "image": "assets/img/sanrio-colorful-dress-plush.jpg",
+    "affiliate_url": "https://www.japanla.com/products/sanrio-colorful-dress-plush",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2027-01-02-b",
+    "drop_date": "2027-01-02",
+    "category": "stationery",
+    "name": "Sanrio Index Sticky Notes (Cinnamoroll)",
+    "blurb": "$6.99 (was $8.99) at kawaii pen shop. 90 little arched tab notes with cinnamoroll in a flower crown, a nightcap, a beret and holding balloons, in pastel lilac, blue, pink and cream. cinnamoroll only, 4 left.",
+    "cute_score": 4,
+    "emoji": "🐶",
+    "image": "assets/img/sanrio-index-sticky-notes-cinnamoroll.jpg",
+    "affiliate_url": "https://kawaiipenshop.com/collections/all/products/sanrio-index-sticky-notes",
+    "button_text": "shop it"
+  },
+  {
+    "id": "drop-2027-01-02-c",
+    "drop_date": "2027-01-02",
+    "category": "room decor",
+    "name": "Macaron Cloud LED Table Lamp",
+    "blurb": "$54.99 (was $76.99) at roomtery. a puffy two-tier cloud shade on a slim chrome stem, glows in three tones from warm to cool and dims smoothly. white, orange or pink shade, about 8 x 11.6in, in stock.",
+    "cute_score": 4,
+    "emoji": "☁️",
+    "image": "assets/img/macaron-cloud-led-table-lamp.jpg",
+    "affiliate_url": "https://roomtery.com/products/macaron-cloud-led-table-lamp",
+    "button_text": "shop it"
   }
 ]
